@@ -15,7 +15,6 @@
     <li><a href="https://github.com/MVKoleva21/TBA/wiki/Technical-overview">Technical overview</a></li>
         <ul>
           <li>Our Tech Stack</li>
-          <li>Blockschemes</li>
        </ul>
     </li>
     <li><a href="https://github.com/MVKoleva21/TBA/wiki/How-to-download">How to download</a></li>
